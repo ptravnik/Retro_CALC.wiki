@@ -2,7 +2,7 @@
 
 ## Stack control
 * **ENTER**: Evaluates equation in the command line. If a number, pushes to stack. If the command line is empty, pushes the stack by duplicating X register.
-* **SWAP** (arrow key down): Swaps X and Y registers. The command line is unchanged.
+* **SWAP** (arrow key down): Swaps X and Y registers. The command line is unchanged. Alternatively use _swap_ in command line.
 * **ESC**: clears command line and messages.
 * **Previous command** (arrow key up): Restores the previous command in the command line.
 
@@ -16,7 +16,7 @@
 * **neg** : Changes sign of X. Previous X stored.
 
 ## Trigonometry
-* **amode** : sets the angle computation mode. 0-degrees, 1-radian, 2-gradian. An alternative use is amode(deg), amode(rad), amode(grad) 
+* **amode** : sets the angle computation mode. 0-degrees, 1-radian, 2-gradian. An alternative use is _amode(deg)_, _amode(rad)_ or _amode(grad)_ in the command line
 * **sin** : Computes sine of X register. Accuracy warning is given if |X| > 1e18 radian.
 * **cos** : Computes sine of X register. Accuracy warning is given if |X| > 1e18 radian.
 * **tan** : Computes sine of X register. Accuracy warning is given if |X| > 1e18 radian.
