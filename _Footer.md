@@ -1,1 +1,1 @@
-[\<Build Instructions\>](/ptravnik/Retro_CALC/blob/master/README.md)   [\<License\>](/ptravnik/Retro_CALC/blob/master/LICENSE)
+[\<Build Instructions\>](/ptravnik/Retro_CALC/blob/master/README.md)   [\<License\>](/ptravnik/Retro_CALC/blob/master/LICENSE) [\<HACKADAY Page\>](https://hackaday.io/project/164645-terminal-basic-programmable-calculator)
