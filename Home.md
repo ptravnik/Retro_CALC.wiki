@@ -9,3 +9,4 @@ The main project's goal is to create an autonomous pocket-size device, based on 
 1. [Implemented Algebra Functions](/ptravnik/Retro_CALC/wiki/05.-Implemented-Algebra-Functions)
 1. [Additional Functionality](/ptravnik/Retro_CALC/wiki/06.-Additional-Functionality)
 1. [Variables](/ptravnik/Retro_CALC/wiki/07.-Variables)
+1. [Computation Examples](/ptravnik/Retro_CALC/wiki/08.-Computation Examples)
