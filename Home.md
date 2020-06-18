@@ -10,7 +10,7 @@ The main project's goal is to create an autonomous pocket-size device, based on 
 1. [Comments](/ptravnik/Retro_CALC/wiki/03.-Comments)
 1. [Keywords](/ptravnik/Retro_CALC/wiki/04.-Keywords)
 1. [Numbers](/ptravnik/Retro_CALC/wiki/05.-Numbers)
-1. [Constants](/ptravnik/Retro_CALC/wiki/06.-Constants)
+1. [Constants](/ptravnik/Retro_CALC/wiki/07.-Constants)
 1. [Variables](/ptravnik/Retro_CALC/wiki/08.-Variables)
 1. [Functions](/ptravnik/Retro_CALC/wiki/09.-Functions)
 1. [Algebraic Functions](/ptravnik/Retro_CALC/wiki/10.-Algebraic-Functions)
